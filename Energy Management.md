@@ -26,7 +26,7 @@
 * Eating sweets and healthy food also makes me excited
 * Traveling to new places and exploring those areas and landscapes, learning about their culture and behavior, and having conversations with native people also excites me. I enjoy learning about their lives, their views, and how they think about living there. Seeing them happy also makes me happy and excited.
 
-* ## Question 4
+## Question 4
 
 * Sleep is unfortunately not a lifestyle luxury; it is a non-negotiable biological necessity.
 * It is a life support system and Mother Nature's best effort yet at immortality.
